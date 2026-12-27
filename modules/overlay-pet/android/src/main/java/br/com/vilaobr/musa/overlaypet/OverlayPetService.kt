@@ -343,7 +343,7 @@ class OverlayPetService : Service() {
       .setContentTitle("Musa está por aqui 🖤")
       .setContentText("Segure e arraste para mover • toque 2x para conversar")
       .setOngoing(true)
-      .setSilent(true)
+
       .setShowWhen(false)
     open?.let { builder.setContentIntent(it) }
     builder.addAction(
