@@ -1,0 +1,7 @@
+{
+  "name": "overlay-pet",
+  "version": "1.0.0",
+  "description": "Musa flutuante: janela overlay sobre outros apps (Android)",
+  "main": "index.ts",
+  "private": true
+}
