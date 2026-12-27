@@ -1,0 +1,6 @@
+html,body{margin:0;padding:0;background:transparent;overflow:hidden;width:100%;height:100%;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
+#stage{position:relative;width:100%;height:100%}
+#musa{position:absolute;left:0;top:0;width:100%;height:100%;touch-action:none}
+#bubble{position:absolute;left:50%;top:2px;transform:translateX(-50%);max-width:170px;background:rgba(30,26,46,.94);color:#F3F0FA;border:1px solid #7651D6;border-radius:14px;padding:6px 9px;font:600 11px/1.35 system-ui,-apple-system,Roboto,sans-serif;text-align:center;box-shadow:0 4px 14px rgba(0,0,0,.35);pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:2}
+#bubble:after{content:"";position:absolute;left:50%;bottom:-6px;margin-left:-6px;border:6px solid transparent;border-top-color:rgba(30,26,46,.94);border-bottom:0}
+#bubble.hidden{opacity:0;transform:translateX(-50%) translateY(6px)}
