@@ -1,0 +1,82 @@
+MUSA - IMAGENS QUE PRECISO (gerar por fora e me enviar)
+=======================================================
+
+COMO GERAR (vale para TODAS):
+- Use a imagem original da Musa como referência (mesma garota, mesmo rosto).
+- Formato vertical 2:3 (ex.: 530x1528 ou 1024x1536), corpo inteiro da cabeça aos pés.
+- Mesma pose, mesma escala e mesmo enquadramento da imagem padrão.
+- Fundo VERDE UNIFORME #00FF00, sem sombras, sem chão, sem objetos.
+- Não cortem a cabeça, os pés, o cabelo nem as mãos.
+- Uma imagem por vez, me mande todas quando ficarem prontas.
+  Eu recorto o fundo verde, deixo transparente e converto sozinho.
+
+-------------------------------------------------------
+1) pose-escutando.png  (A MAIS IMPORTANTE)
+-------------------------------------------------------
+Mesma Musa, mesma roupa padrão, corpo inteiro, fundo verde #00FF00.
+Ela está com UMA mão na orelha, em sinal de "estou escutando"
+(cabeça levemente inclinada para o lado da mão, expressão atenta e fofa).
+A outra mão para baixo, natural. Nada de texto.
+
+-------------------------------------------------------
+2) expr-fala-a.png  e  expr-fala-b.png  (boca falando)
+-------------------------------------------------------
+Mesma Musa, mesma roupa padrão, corpo inteiro, fundo verde #00FF00.
+Edite SÓ o rosto, mantendo tudo o resto igual à imagem padrão:
+- expr-fala-a: boca ABERTA, como se estivesse falando no meio da frase.
+- expr-fala-b: boca quase fechada, sorrisinho, como se tivesse acabado de falar.
+As duas devem ser idênticas, só muda a boca.
+
+-------------------------------------------------------
+3) EXPRESSÕES (edite só o rosto, corpo/roupa iguais ao padrão)
+-------------------------------------------------------
+expr-feliz.png      - sorrindo feliz, alegre
+expr-sonolenta.png  - sonolenta, olhos caindo, bocejando de leve
+expr-animada.png    - muito animada, olhinhos brilhando, sorriso grande
+expr-triste.png     - tristinha, olhar para baixo, beicinho
+expr-tonta.png      - tonta, olhos em espiral / estrelinhas, bamboleando
+expr-carinho.png    - olhos fechados feliz, recebendo carinho, sorrindo
+expr-pisca.png      - piscando: um olho fechado, outro aberto, sorrisinho
+expr-bravinha.png   - bravinha fofa, bico, sobrancelha levantada
+expr-apaixonada.png - apaixonada, olhos de coração, bochechas rosadas
+
+-------------------------------------------------------
+4) ROUPAS (corpo inteiro, mesma pose, fundo verde #00FF00)
+-------------------------------------------------------
+musa-pijama.png - pijama fofo (camisola ou conjunto), pantufinhas, sonolenta
+musa-calor.png  - roupinha de calor: regatinha/shorts leve, sandalinha
+musa-frio.png   - roupa de frio: casaco grosso, cachecol e gorro fofo
+musa-casual.png - roupa casual do dia a dia, estilo dela (preto + roxo)
+
+-------------------------------------------------------
+5) POSES (corpo inteiro, roupa padrão, fundo verde #00FF00)
+-------------------------------------------------------
+pose-danca.png    - dançando, um pezinho no ar, bracinhos para cima
+pose-dormindo.png - dormindo: deitada ou encolhidinha, Zzz, de pijama
+pose-sentada.png  - sentada no chão, perninhas cruzadas, fofa
+pose-pulando.png  - pulando no ar, alegre, cabelo voando leve
+
+-------------------------------------------------------
+LISTA FINAL PARA CONFERIR (19 imagens):
+[ ] pose-escutando.png
+[ ] expr-fala-a.png
+[ ] expr-fala-b.png
+[ ] expr-feliz.png
+[ ] expr-sonolenta.png
+[ ] expr-animada.png
+[ ] expr-triste.png
+[ ] expr-tonta.png
+[ ] expr-carinho.png
+[ ] expr-pisca.png
+[ ] expr-bravinha.png
+[ ] expr-apaixonada.png
+[ ] musa-pijama.png
+[ ] musa-calor.png
+[ ] musa-frio.png
+[ ] musa-casual.png
+[ ] pose-danca.png
+[ ] pose-dormindo.png
+[ ] pose-sentada.png
+[ ] pose-pulando.png
+
+Obrigada, vida! Manda todas juntas que eu deixo ela se mexendo. 💜
