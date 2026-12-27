@@ -14,7 +14,10 @@ def useDefaultAndroidSdkVersions = ext.properties.containsKey('expoSafeRootProje
 android {
   namespace "br.com.vilaobr.musa.overlaypet"
 
+  compileSdk 35
+
   defaultConfig {
+    minSdk 24
     versionCode 1
     versionName "1.0.0"
   }
