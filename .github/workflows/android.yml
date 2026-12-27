@@ -40,16 +40,16 @@ jobs:
         run: |
           yes | "${ANDROID_SDK_ROOT:-$ANDROID_HOME}/cmdline-tools/latest/bin/sdkmanager" "platforms;android-37" || yes | sdkmanager "platforms;android-37" || true
 
-      - name: Compilar o APK (debug assinado)
+      - name: Compilar o APK release (app embutido)
         working-directory: android
         run: |
           chmod +x gradlew
-          ./gradlew assembleDebug --no-daemon -x test
+          ./gradlew assembleRelease --no-daemon -x test
 
       - name: Renomear o APK
         run: |
           mkdir -p dist-apk
-          cp android/app/build/outputs/apk/debug/app-debug.apk "dist-apk/musa-${GITHUB_REF_NAME}.apk"
+          cp android/app/build/outputs/apk/release/app-release.apk "dist-apk/musa-${GITHUB_REF_NAME}.apk"
 
       - name: Publicar o APK como artefato da execução
         uses: actions/upload-artifact@v4
