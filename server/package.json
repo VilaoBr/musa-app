@@ -1,0 +1,20 @@
+{
+  "name": "musa-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Servidor opcional da Musa: POST /chat com Gemini (ou OpenAI), para o app conversar sem chave no celular.",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
