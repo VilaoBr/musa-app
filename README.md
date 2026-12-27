@@ -4,7 +4,7 @@ Sua companheira digital no celular: uma garota gótica de anime que mora na tela
 anda, dança, dorme, sente calor e frio — e conversa com você **por texto e por voz**,
 online (Gemini) ou **100% offline** com IA rodando no próprio aparelho.
 
-Repositório **privado** do projeto. App Android (Expo / React Native).
+Repositório **público** do projeto. App Android (Expo / React Native).
 
 ## O que ela faz
 
